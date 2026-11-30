@@ -21,6 +21,6 @@ This project focuses on implementing Principal Component Analysis (PCA) from scr
 - Nadia Akua Nsiah Odame
 
 ## Project Resources
-- **Google Colab Notebook:** [Insert Google Colab Link](YOUR_GOOGLE_COLAB_LINK)
-- **Dataset Source:** [Insert Dataset Link](YOUR_DATASET_LINK)
+- **Google Colab Notebook:** [https://colab.research.google.com/drive/1UapOVzYpA6o_UI_KnYO8AZNBcHoKO-Sl#scrollTo=kRzDd4eyWaq7]
+- **Dataset Source:** [https://github.com/Nadia-Odame/Mathematics-For-Machine-Learning-Formative-2-Peer-Pair-5/edit/main/african_emissions_economy_2000_2022.csv]
 - **Task Tracker:** [https://docs.google.com/spreadsheets/d/1RzEhy56KwqiQsr7cElluhuBQKCHmVp9ptmNKenv--uM/edit?gid=0#gid=0]
