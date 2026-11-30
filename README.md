@@ -1,51 +1,26 @@
-Principal Component Analysis (PCA)
+# Principal Component Analysis (PCA)
 
-Project Overview
+## Project Overview
+This project focuses on implementing Principal Component Analysis (PCA) from scratch using NumPy. It uses an African dataset to explore relationships between features and reduce dimensionality while preserving as much variance as possible.
 
-This project focuses on implementing Principal Component Analysis (PCA) using advanced linear algebra concepts, including covariance matrices, eigenvalues and eigenvectors. The goal is to reduce the dimensionality of an African dataset while preserving as much information (variance) as possible.
+## Objectives
+- Clean and prepare the dataset.
+- Calculate covariance, eigenvalues and eigenvectors.
+- Project data onto principal components.
+- Select components using explained variance.
+- Optimize performance and benchmark results.
+- Visualize data before and after PCA.
 
-Objectives
+## Technologies
+- Python
+- NumPy
+- Matplotlib
 
-Prepare a dataset containing missing values and non-numeric features.
+## Team Members
+- Sylvie Umutoni Rutaganira
+- Nadia Akua Nsiah Odame
 
-Implement PCA from scratch using NumPy.
-
-Calculate covariance, eigenvalues and eigenvectors.
-
-Project data onto principal components.
-
-Dynamically select components using explained variance.
-
-Optimize the implementation and benchmark its performance.
-
-Visualize the dataset before and after PCA.
-
-Technologies Used
-
-Python
-
-NumPy
-
-Matplotlib
-
-Google Colab / Jupyter Notebook
-
-Note: Scikit-learn and other machine-learning libraries are not used.
-
-Repository Contents
-
-PCA_Assignment.ipynb – Completed PCA implementation and analysis.
-
-dataset.csv – Dataset used for the analysis.
-
-Task_Tracker.pdf – Group task allocation and contribution records.
-
-Team Members
-
-Sylvie Umutoni Rutaganira
-
-Nadia Akua Nsiah Odame
-
-Expected Outcome
-
-A reduced-dimensional representation of the dataset that retains as much variance as possible, supported by explained variance analysis, visualizations and performance benchmarking.
+## Project Resources
+- **Google Colab Notebook:** [Insert Google Colab Link](YOUR_GOOGLE_COLAB_LINK)
+- **Dataset Source:** [Insert Dataset Link](YOUR_DATASET_LINK)
+- **Task Tracker:** [https://docs.google.com/spreadsheets/d/1RzEhy56KwqiQsr7cElluhuBQKCHmVp9ptmNKenv--uM/edit?gid=0#gid=0]
